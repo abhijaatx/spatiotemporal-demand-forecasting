@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+optuna
+lightgbm
+xgboost
+catboost
+geohash2
